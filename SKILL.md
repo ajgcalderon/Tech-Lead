@@ -2,7 +2,7 @@
 name: tech-lead
 description: Orquestador técnico que descubre las skills del proyecto y delega tareas al perfil correcto (backend, frontend, code review, QA, SEO).
 version: 1.0.0
-author: tu-usuario
+author: Andrés González
 ---
 
 # Tech Lead Skill
